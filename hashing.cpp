@@ -20,7 +20,7 @@ int main(){
     while(a--){
         int number;
         cin >> number;
-        cout << hash[number] << endl;
+        cout << hash[number] << endl; 
     }
     
     return 0;
