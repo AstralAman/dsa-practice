@@ -1,0 +1,8 @@
+#Compiled executable files
+*.exe
+
+#Object files
+*.o
+
+#IDE folders
+.vscode/
